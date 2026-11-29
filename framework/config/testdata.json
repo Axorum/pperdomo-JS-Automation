@@ -2,5 +2,7 @@
   "loginSuccessMessage": "Welcome to the Secure Area. When you are done click logout below.",
   "successfulBasicAuthMessage": "Congratulations! You must have the proper credentials.",
   "fileForUpload": "",
-  "downloadFileName": ""
+  "downloadFileName": "",
+  "IncorrectPassword":  "Your password is invalid",
+  "IncorrectUsername": "Your username is invalid"
 }

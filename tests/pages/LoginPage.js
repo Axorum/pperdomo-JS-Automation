@@ -7,6 +7,7 @@ export default class LoginPage extends BasePage {
     this.usernameInput = new TextBox(page.getByLabel('Username'), 'Username input');
     this.passwordInput = new TextBox(page.getByLabel('Password'), 'Password input');
     this.loginButton = new Button(page.getByRole('button', { name: 'Login' }), 'Login button');
+    this.ErrorCode = new Label(page.locator('#flash.error'), 'Error Code');
   }
 
   async typeUsername(username) {
@@ -19,5 +20,8 @@ export default class LoginPage extends BasePage {
 
   async clickLoginButton() {
     await this.loginButton.click();
+  }
+  async errorCodeMessage() {
+    return await this.ErrorCode.getText();
   }
 }
