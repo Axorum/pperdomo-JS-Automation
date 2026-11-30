@@ -8,10 +8,10 @@ export default class MainPage extends BasePage {
       'Main Page'
     );
     this.page = page;
-    this.navigationLink = (text) => new Label(this.page.getByRole('link', { name: text }), `Navigation link: ${text}`);
+    this.navigationLink = (text, mode = false) => new Label(this.page.getByRole('link', { name: text, exact: mode}), `Navigation link: ${text}`);
   }
 
-  async clickNavigationLink(navigationText) {
-    await this.navigationLink(navigationText).click();
+  async clickNavigationLink(navigationText, mode = false) {
+    await this.navigationLink(navigationText, mode).click();
   }
 }
