@@ -1,5 +1,5 @@
-import BasePage from "#framework/ui/page/BasePage.js";
-import { Checkbox, Label, ElementsList } from '#framework/ui/elements/index.js';
+import BasePage from '#framework/ui/page/BasePage.js';
+import {Checkbox, Label, ElementsList } from '#framework/ui/elements/index.js';
 
 export default class CheckPage extends BasePage {
   constructor(page) {

@@ -30,7 +30,7 @@ test.describe('Checkboxes can be toogled', () => {
     expect(await checkPage.isCheckboxEnabled(1)).toBe(false);
   });
 
-})
+});
 
 
 
