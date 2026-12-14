@@ -1,4 +1,4 @@
-import BasePage from "#framework/ui/page/BasePage.js";
+import BasePage from '#framework/ui/page/BasePage.js';
 import { Checkbox, Label, ElementsList } from '#framework/ui/elements/index.js';
 
 export default class CheckPage extends BasePage {
@@ -18,4 +18,4 @@ export default class CheckPage extends BasePage {
   async DisableCheckbox(position) {
     await this.checkboxes.getByIndex(position).uncheck();
   }
-}
+};
