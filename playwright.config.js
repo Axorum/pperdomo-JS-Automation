@@ -44,6 +44,7 @@ export default defineConfig({
   reporter: [
     ['list'],
     ['html', { open: 'never' }],
+    ['allure-playwright',{resultsDir: 'allure-results'}],
     ...(isCI ? [['junit', { outputFile: 'results.xml' }]] : [])
   ],
 
